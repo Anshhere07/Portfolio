@@ -466,7 +466,7 @@ document.querySelectorAll('[data-tilt]').forEach((card) => {
 
   // Right-Edge Section Rail Sync
   const railLinks = document.querySelectorAll('.rail-item');
-  const sections = ['home', 'skills', 'video-projects', 'coding-projects', 'contact']
+  const sections = ['home', 'pr-relations', 'skills', 'video-projects', 'coding-projects', 'contact']
     .map((id) => document.getElementById(id))
     .filter(Boolean);
 

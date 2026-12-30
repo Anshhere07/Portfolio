@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ansh Saxena — Video Editor, Social Media Strategist & Developer</title>
+  <link rel="icon" href="./images/favicon.png" />
+  <link rel="stylesheet" href="/main.css" />
+</head>
+
+<body class="bg-[#070709] text-zinc-100 antialiased selection:bg-white selection:text-black">
+
+  <!-- Minimal Floating Glassmorphic Navbar -->
+  <header class="fixed top-4 left-0 right-0 z-50 px-4">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+      <a href="#home"
+        class="glass-pill px-5 py-2.5 rounded-full flex items-center gap-2 text-base font-bold tracking-tight hover:border-white/30 transition">
+        <span class="text-white">Ansh</span><span class="text-zinc-400 font-medium">Saxena</span><span
+          class="w-1.5 h-1.5 rounded-full bg-white inline-block"></span>
+      </a>
+
+      <nav
+        class="hidden md:flex glass-pill px-6 py-2.5 rounded-full items-center gap-7 text-sm font-medium text-zinc-400">
+        <a href="#home" class="hover:text-white transition">Home</a>
+        <a href="#skills" class="hover:text-white transition">Services</a>
+        <a href="#video-projects" class="hover:text-white transition">Video & Social</a>
+        <a href="#coding-projects" class="hover:text-white transition">Coding</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="#video-projects"
+          class="hidden sm:inline-flex items-center gap-1.5 glass-pill hover:border-white/35 text-white text-xs md:text-sm font-medium px-4 py-2.5 rounded-full transition">
+          Watch Reels
+        </a>
+        <a href="tel:+916394395060" aria-label="Call +91 6394395060"
+          class="hidden sm:inline-flex items-center gap-2 bg-white hover:bg-zinc-200 text-black text-xs md:text-sm font-semibold px-5 py-2.5 rounded-full transition hover:scale-[1.02]">
+          <ion-icon name="call" class="text-base"></ion-icon>
+          <span>+91 6394395060</span>
+        </a>
+        <button id="menu-btn" aria-label="Toggle menu"
+          class="md:hidden glass-pill p-2.5 rounded-full text-zinc-200 hover:text-white transition">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="menu"
+      class="hidden md:hidden mt-3 max-w-md mx-auto glass-pill rounded-2xl p-4 flex-col space-y-2 text-sm font-medium text-zinc-300">
+      <a href="#home" class="block px-3 py-2 rounded-lg hover:bg-white/5 hover:text-white">Home</a>
+      <a href="#skills" class="block px-3 py-2 rounded-lg hover:bg-white/5 hover:text-white">Services</a>
+      <a href="#video-projects" class="block px-3 py-2 rounded-lg hover:bg-white/5 hover:text-white">Video & Social</a>
+      <a href="#coding-projects" class="block px-3 py-2 rounded-lg hover:bg-white/5 hover:text-white">Coding
+        Projects</a>
+      <a href="#contact" class="block px-3 py-2 rounded-lg hover:bg-white/5 hover:text-white">Contact</a>
+      <a href="tel:+916394395060" class="flex items-center justify-center gap-2 bg-white text-black font-semibold py-2 rounded-full mt-2">
+        <ion-icon name="call" class="text-base"></ion-icon>
+        <span>+91 6394395060</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Fixed Right-Edge Vertical Section Rail -->
+  <aside id="section-rail" class="hidden lg:flex fixed right-6 top-1/2 -translate-y-1/2 z-40 flex-col items-end gap-3">
+    <a href="#home" data-section="home" class="rail-item group flex items-center gap-2.5">
+      <span
+        class="rail-label text-[10px] font-semibold tracking-widest uppercase px-2 py-0.5 rounded bg-black/80 border border-white/10 text-zinc-400 opacity-0 group-hover:opacity-100 transition">INTRO</span>
+      <span class="section-dot is-active"></span>
+    </a>
+    <a href="#skills" data-section="skills" class="rail-item group flex items-center gap-2.5">
+      <span
+        class="rail-label text-[10px] font-semibold tracking-widest uppercase px-2 py-0.5 rounded bg-black/80 border border-white/10 text-zinc-400 opacity-0 group-hover:opacity-100 transition">SERVICES</span>
+      <span class="section-dot"></span>
+    </a>
+    <a href="#video-projects" data-section="video-projects" class="rail-item group flex items-center gap-2.5">
+      <span
+        class="rail-label text-[10px] font-semibold tracking-widest uppercase px-2 py-0.5 rounded bg-black/80 border border-white/10 text-zinc-400 opacity-0 group-hover:opacity-100 transition">VIDEO
+        & REELS</span>
+      <span class="section-dot"></span>
+    </a>
+    <a href="#coding-projects" data-section="coding-projects" class="rail-item group flex items-center gap-2.5">
+      <span
+        class="rail-label text-[10px] font-semibold tracking-widest uppercase px-2 py-0.5 rounded bg-black/80 border border-white/10 text-zinc-400 opacity-0 group-hover:opacity-100 transition">CODING</span>
+      <span class="section-dot"></span>
+    </a>
+    <a href="#contact" data-section="contact" class="rail-item group flex items-center gap-2.5">
+      <span
+        class="rail-label text-[10px] font-semibold tracking-widest uppercase px-2 py-0.5 rounded bg-black/80 border border-white/10 text-zinc-400 opacity-0 group-hover:opacity-100 transition">CONNECT</span>
+      <span class="section-dot"></span>
+    </a>
+  </aside>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden">
+    <canvas id="hero-canvas" class="absolute inset-0 w-full h-full pointer-events-none opacity-65"></canvas>
+
+    <div
+      class="absolute -top-40 -left-40 w-[440px] h-[440px] rounded-full bg-white/[0.04] blur-[150px] pointer-events-none">
+    </div>
+    <div
+      class="absolute -bottom-40 -right-24 w-[480px] h-[480px] rounded-full bg-sky-400/[0.07] blur-[150px] pointer-events-none">
+    </div>
+
+    <div
+      class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <!-- Left Hero Copy -->
+      <div class="lg:col-span-7 text-center lg:text-left">
+        <div
+          class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs font-medium tracking-wider uppercase text-zinc-300 mb-6">
+          <span class="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse"></span>
+          Available for Video Editing, Social Media & Web Projects
+        </div>
+
+        <h1 class="text-4xl sm:text-6xl xl:text-7xl font-bold tracking-[-0.03em] leading-[1.08] mb-5 text-white">
+          Hii!! I'm <span class="text-sky-400">Ansh</span> <span class="text-white">Saxena.</span>
+        </h1>
+
+        <p class="text-2xl sm:text-4xl font-semibold text-zinc-300 mb-6">
+          I am a <span class="role text-white"></span>
+        </p>
+
+        <p class="text-base sm:text-lg text-zinc-400 max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+          High-retention <span class="text-white font-medium">Video Editor</span>, <span
+            class="text-white font-medium">Social Media Strategist</span>, and Frontend Developer —
+          helping brands, creators, and clinics grow with scroll-stopping Reels, motion graphics, and modern web
+          experiences.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4">
+          <a href="#video-projects"
+            class="bg-white hover:bg-zinc-200 text-black font-semibold px-7 py-3.5 rounded-full transition hover:scale-[1.02]">
+            Watch Edited Reels →
+          </a>
+          <a href="#coding-projects"
+            class="px-7 py-3.5 rounded-full border border-white/20 text-white font-medium hover:bg-white/5 transition hover:scale-[1.02]">
+            Coding Projects
+          </a>
+        </div>
+
+        <!-- Client Growth Metrics -->
+        <div class="mt-12 pt-8 border-t border-white/10 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0">
+          <div>
+            <div class="text-2xl sm:text-3xl font-bold text-white">5+</div>
+            <div class="text-xs text-zinc-500 uppercase tracking-wider mt-1">Active IG Handles</div>
+          </div>
+          <div>
+            <div class="text-2xl sm:text-3xl font-bold text-sky-400">10k+</div>
+            <div class="text-xs text-zinc-500 uppercase tracking-wider mt-1">Combined Followers</div>
+          </div>
+          <div>
+            <div class="text-2xl sm:text-3xl font-bold text-white">9:16</div>
+            <div class="text-xs text-zinc-500 uppercase tracking-wider mt-1">On-Site Reel Player</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Hero 3D Interactive Portrait Card (Updated Photo) -->
+      <div class="lg:col-span-5 flex justify-center tilt-scene">
+        <div class="tilt-card rounded-3xl p-4 sm:p-5 max-w-sm w-full corner-glow-box" data-tilt>
+          <div class="relative rounded-2xl overflow-hidden tilt-depth-1">
+            <img src="./images/hero-ansh.jpg" alt="Ansh Saxena"
+              class="w-full h-[420px] sm:h-[460px] object-cover object-top" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent"></div>
+            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between tilt-depth-2">
+              <div>
+                <span class="text-[11px] font-semibold uppercase tracking-widest text-sky-400">Video & Social</span>
+                <p class="text-lg font-bold text-white leading-tight">Content & Growth</p>
+              </div>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white text-black">Reels / Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal Discipline Marquee -->
+  <div class="border-y border-white/10 bg-[#0A0A0D] py-4 overflow-hidden select-none">
+    <div
+      class="animate-marquee flex items-center gap-10 text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-zinc-400">
+      <span>Reels & Shorts Editing</span><span class="text-sky-400">•</span>
+      <span>Social Media Handling</span><span class="text-white/40">•</span>
+      <span>Motion Graphics</span><span class="text-sky-400">•</span>
+      <span>YouTube Storytelling</span><span class="text-white/40">•</span>
+      <span>React & Next.js</span><span class="text-sky-400">•</span>
+      <span>3D Interactive Web UI</span><span class="text-white/40">•</span>
+      <!-- Duplicate for seamless loop -->
+      <span>Reels & Shorts Editing</span><span class="text-sky-400">•</span>
+      <span>Social Media Handling</span><span class="text-white/40">•</span>
+      <span>Motion Graphics</span><span class="text-sky-400">•</span>
+      <span>YouTube Storytelling</span><span class="text-white/40">•</span>
+      <span>React & Next.js</span><span class="text-sky-400">•</span>
+      <span>3D Interactive Web UI</span><span class="text-white/40">•</span>
+    </div>
+  </div>
+
+  <!-- SERVICES SECTION -->
+  <section id="skills" class="py-24 px-4 sm:px-6 relative reveal-blur">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.25em] text-zinc-500">Services</span>
+          <h2 class="text-4xl sm:text-5xl font-bold tracking-tight mt-2 text-white">
+            What I <span class="text-sky-400">Edit</span>, Manage & Build.
+          </h2>
+        </div>
+        <p class="text-zinc-400 max-w-md text-sm sm:text-base">
+          End-to-end video editing, social media account handling, and modern web development.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 tilt-scene">
+        <div class="tilt-card rounded-2xl p-7 flex flex-col justify-between" data-tilt>
+          <div class="tilt-depth-1">
+            <div
+              class="w-12 h-12 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center mb-6">
+              <img src="./images/m1pg3vns.png" alt="Video Editor" class="w-8 h-8 object-contain" />
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-2">Video Editing & Motion</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              High-retention Reels, YouTube edits, kinetic captions, speed ramping, sound design, and color grading
+              built for watch-time.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10 text-xs font-medium text-white tilt-depth-2">
+            Reels, Ads & YouTube →
+          </div>
+        </div>
+
+        <div class="tilt-card rounded-2xl p-7 flex flex-col justify-between" data-tilt>
+          <div class="tilt-depth-1">
+            <div
+              class="w-12 h-12 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center mb-6">
+              <ion-icon class="w-7 h-7 text-sky-400" name="logo-instagram"></ion-icon>
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-2">Social Media Handling</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              Monthly content calendars, daily posting, Instagram growth strategy, community engagement, and
+              lead-focused campaigns.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10 text-xs font-medium text-sky-400 tilt-depth-2">
+            Strategy & Account Growth →
+          </div>
+        </div>
+
+        <div class="tilt-card rounded-2xl p-7 flex flex-col justify-between" data-tilt>
+          <div class="tilt-depth-1">
+            <div
+              class="w-12 h-12 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center mb-6">
+              <img src="./images/canva.png" alt="Graphic Designer" class="w-8 h-8 object-contain" />
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-2">Thumbnails & Brand Design</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              High-CTR YouTube thumbnails, Instagram carousel templates, and cohesive visual identity systems for
+              creators and brands.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10 text-xs font-medium text-white tilt-depth-2">
+            Carousels & Thumbnails →
+          </div>
+        </div>
+
+        <div class="tilt-card rounded-2xl p-7 flex flex-col justify-between" data-tilt>
+          <div class="tilt-depth-1">
+            <div
+              class="w-12 h-12 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center mb-6">
+              <ion-icon class="w-7 h-7 text-sky-400" name="logo-react"></ion-icon>
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-2">React & Next.js Developer</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              Fast, responsive websites and interactive web applications with clean modern UI/UX architecture.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10 text-xs font-medium text-zinc-300 tilt-depth-2">
+            Frontend & Web Apps →
+          </div>
+        </div>
+
+        <div class="tilt-card rounded-2xl p-7 flex flex-col justify-between" data-tilt>
+          <div class="tilt-depth-1">
+            <div
+              class="w-12 h-12 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center mb-6">
+              <img src="./images/tailwind.png" alt="Tailwind CSS" class="w-9 h-7 object-contain" />
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-2">Tailwind & 3D UI</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              Responsive design systems, glassmorphism, 3D perspective interactions, and pixel-accurate landing pages.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10 text-xs font-medium text-zinc-300 tilt-depth-2">
+            Landing Pages →
+          </div>
+        </div>
+
+        <div class="tilt-card rounded-2xl p-7 flex flex-col justify-between" data-tilt>
+          <div class="tilt-depth-1">
+            <div
+              class="w-12 h-12 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center mb-6">
+              <img src="./images/python.png" alt="Django Framework" class="w-8 h-8 object-contain" />
+            </div>
+            <h3 class="text-xl font-semibold text-white mb-2">Django & Backend</h3>
+            <p class="text-zinc-400 text-sm leading-relaxed">
+              Rapid backend development with Python/Django and MongoDB for dynamic client portals and custom tools.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10 text-xs font-medium text-zinc-300 tilt-depth-2">
+            APIs & Portals →
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1: VIDEO EDITING & SOCIAL MEDIA HANDLING (9:16 ON-SITE REEL STUDIO) -->
+  <section id="video-projects"
+    class="section-wipe py-24 px-4 sm:px-6 bg-[#0A0A0D] border-y border-white/10 reveal-blur">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.25em] text-sky-400">01 / Video Editing & Social
+            Handling</span>
+          <h2 class="text-4xl sm:text-5xl font-bold tracking-tight mt-2 text-white">
+            Watch Client <span class="text-sky-400">Reels</span> Right Here.
+          </h2>
+          <p class="text-zinc-400 mt-3 max-w-2xl text-sm sm:text-base">
+            Select any client account below to play their edited 9:16 Reels directly on this page — no redirects needed,
+            plus a button to inspect their full Instagram profile.
+          </p>
+        </div>
+        <div class="text-xs text-zinc-500 font-medium uppercase tracking-widest">
+          5 Handled Accounts • 10 Embedded Reels
+        </div>
+      </div>
+
+      <!-- Side-by-Side 9:16 Reel Showcase -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- Left: 5 Handled Client Accounts -->
+        <div class="lg:col-span-7 space-y-4" id="client-reel-list">
+
+          <!-- Client 1: Satyanand Hospital -->
+          <div
+            class="client-tab is-active rounded-2xl bg-[#111114] border border-white/10 p-5 transition cursor-pointer"
+            data-client="satyanand">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <h3 class="text-lg font-bold text-white">Satyanand Hospital</h3>
+                  <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-white/10 text-sky-400">7,319
+                    Followers</span>
+                </div>
+                <p class="text-xs text-zinc-400 mt-1">@satyanandhospitalpvt.ltd • Healthcare Reels, Doctor Explainers &
+                  Social Handling</p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button"
+                  class="reel-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white text-black transition"
+                  data-reel-url="https://www.instagram.com/reel/DguXU79j1w0/embed/"
+                  data-client-name="Satyanand Hospital" data-client-handle="@satyanandhospitalpvt.ltd">
+                  Reel 1
+                </button>
+                <button type="button"
+                  class="reel-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-zinc-200 hover:bg-white/20 transition"
+                  data-reel-url="https://www.instagram.com/reel/Dg7V-FJyJk6/embed/"
+                  data-client-name="Satyanand Hospital" data-client-handle="@satyanandhospitalpvt.ltd">
+                  Reel 2
+                </button>
+                <a href="https://www.instagram.com/satyanandhospitalpvt.ltd?dmpr=MWN3OWViOHdhb3Z5aQ==" target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-3.5 py-1.5 rounded-full border border-white/20 hover:border-white text-xs font-semibold text-white transition whitespace-nowrap">
+                  Profile ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Client 2: Neuromat -->
+          <div class="client-tab rounded-2xl bg-[#111114] border border-white/10 p-5 transition cursor-pointer"
+            data-client="neuromat">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <h3 class="text-lg font-bold text-white">Neuromat</h3>
+                  <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-white/10 text-sky-400">78.2k
+                    Top Reel</span>
+                </div>
+                <p class="text-xs text-zinc-400 mt-1">@neuromat_2026 • Neuro & Women's Healthcare Reels & Content
+                  Management</p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button"
+                  class="reel-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-zinc-200 hover:bg-white/20 transition"
+                  data-reel-url="https://www.instagram.com/reel/Dgg6Q2aSgO7/embed/" data-client-name="Neuromat"
+                  data-client-handle="@neuromat_2026">
+                  Reel 1
+                </button>
+                <button type="button"
+                  class="reel-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-zinc-200 hover:bg-white/20 transition"
+                  data-reel-url="https://www.instagram.com/reel/DhIN1zTxIGR/embed/" data-client-name="Neuromat"
+                  data-client-handle="@neuromat_2026">
+                  Reel 2
+                </button>
+                <a href="https://www.instagram.com/neuromat_2026?dmpr=dDJiYWUxaWhkaHI=" target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-3.5 py-1.5 rounded-full border border-white/20 hover:border-white text-xs font-semibold text-white transition whitespace-nowrap">
+                  Profile ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Client 3: Jagmohan Lal Hospital -->
+          <div class="client-tab rounded-2xl bg-[#111114] border border-white/10 p-5 transition cursor-pointer"
+            data-client="jagmohan">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <h3 class="text-lg font-bold text-white">Jagmohan Lal Hospital</h3>
+                  <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-white/10 text-sky-400">210
+                    Followers</span>
+                </div>
+                <p class="text-xs text-zinc-400 mt-1">@jagmohanlalhospital • Eye Care & Surgical Awareness Video Editing
+                </p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button"
+                  class="reel-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-zinc-200 hover:bg-white/20 transition"
+                  data-reel-url="https://www.instagram.com/reel/DgpToX5B5yi/embed/"
+                  data-client-name="Jagmohan Lal Hospital" data-client-handle="@jagmohanlalhospital">
+                  Reel 1
+                </button>
+                <button type="button"
+                  class="reel-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-zinc-200 hover:bg-white/20 transition"
+                  data-reel-url="https://www.instagram.com/reel/DgZ1lRKyhXN/embed/"
+                  data-client-name="Jagmohan Lal Hospital" data-client-handle="@jagmohanlalhospital">
+                  Reel 2
+                </button>
+                <a href="https://www.instagram.com/jagmohanlalhospital?evlk=MWpsdWR1bHJ0Z3Ztag==" target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-3.5 py-1.5 rounded-full border border-white/20 hover:border-white text-xs font-semibold text-white transition whitespace-nowrap">
+                  Profile ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Client 4: Gastro Clinic 27 -->
+          <div class="client-tab rounded-2xl bg-[#111114] border border-white/10 p-5 transition cursor-pointer"
+            data-client="gastro">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <h3 class="text-lg font-bold text-white">Gastro Clinic 27</h3>
+                  <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-white/10 text-sky-400">238k
+                    Top Reel</span>
+                </div>
+                <p class="text-xs text-zinc-400 mt-1">@gastroclinic27 • Medical Reels, Motion Captions & Page Growth</p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button"
+                  class="reel-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-zinc-200 hover:bg-white/20 transition"
+                  data-reel-url="https://www.instagram.com/reel/DgzlR13ga4C/embed/" data-client-name="Gastro Clinic 27"
+                  data-client-handle="@gastroclinic27">
+                  Reel 1
+                </button>
+                <button type="button"
+                  class="reel-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-zinc-200 hover:bg-white/20 transition"
+                  data-reel-url="https://www.instagram.com/reel/Dgmr_CqTUNv/embed/" data-client-name="Gastro Clinic 27"
+                  data-client-handle="@gastroclinic27">
+                  Reel 2
+                </button>
+                <a href="https://www.instagram.com/gastroclinic27?bqrl=MWNpOWx2NXZpd3Ix" target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-3.5 py-1.5 rounded-full border border-white/20 hover:border-white text-xs font-semibold text-white transition whitespace-nowrap">
+                  Profile ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Client 5: CA Niloy Shukla -->
+          <div class="client-tab rounded-2xl bg-[#111114] border border-white/10 p-5 transition cursor-pointer"
+            data-client="caniloy">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2">
+                  <h3 class="text-lg font-bold text-white">CA Niloy Shukla</h3>
+                  <span class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-white/10 text-sky-400">Verified •
+                    1,123 Followers</span>
+                </div>
+                <p class="text-xs text-zinc-400 mt-1">@caniloyshukla_ • Finance, Tax & Audit Talking-Head Reels</p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button type="button"
+                  class="reel-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-zinc-200 hover:bg-white/20 transition"
+                  data-reel-url="https://www.instagram.com/reel/DgfBuWmzGEG/embed/" data-client-name="CA Niloy Shukla"
+                  data-client-handle="@caniloyshukla_">
+                  Reel 1
+                </button>
+                <button type="button"
+                  class="reel-switch-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-white/10 text-zinc-200 hover:bg-white/20 transition"
+                  data-reel-url="https://www.instagram.com/reel/DgonhadTWsI/embed/" data-client-name="CA Niloy Shukla"
+                  data-client-handle="@caniloyshukla_">
+                  Reel 2
+                </button>
+                <a href="https://www.instagram.com/caniloyshukla_?dmpr=MWVibHJocnhjcWdjdQ==" target="_blank"
+                  rel="noopener noreferrer"
+                  class="px-3.5 py-1.5 rounded-full border border-white/20 hover:border-white text-xs font-semibold text-white transition whitespace-nowrap">
+                  Profile ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right: Sticky Full 9:16 Reel Embed Player -->
+        <div class="lg:col-span-5 flex flex-col items-center lg:sticky lg:top-24">
+          <div class="mb-3 flex items-center justify-between w-full max-w-[340px] px-1">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-widest text-sky-400">Now Playing (9:16)</span>
+              <h4 id="active-reel-title" class="text-sm font-bold text-white">Satyanand Hospital</h4>
+              <p id="active-reel-handle" class="text-xs text-zinc-400">@satyanandhospitalpvt.ltd</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-white/10 text-[10px] font-semibold text-zinc-200">On-Site
+              Player</span>
+          </div>
+
+          <div class="reel-frame-9-16">
+            <iframe id="reel-embed-iframe" src="https://www.instagram.com/reel/DguXU79j1w0/embed/"
+              title="Instagram Reel Player" allowtransparency="true"
+              allow="autoplay; encrypted-media; picture-in-picture" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Additional Video Editing Highlights -->
+      <div class="mt-16 pt-12 border-t border-white/10">
+        <h3 class="text-2xl font-bold text-white mb-6">More Video Editing & Creative Work</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-7 tilt-scene">
+          <article class="tilt-card rounded-2xl overflow-hidden flex flex-col justify-between" data-tilt>
+            <div>
+              <div
+                class="relative h-44 bg-gradient-to-br from-zinc-900 via-[#121216] to-zinc-800 flex flex-col items-center justify-center p-6">
+                <div
+                  class="w-12 h-12 rounded-full bg-white text-black flex items-center justify-center shadow-lg mb-2 tilt-depth-2">
+                  <ion-icon name="play" class="text-xl ml-0.5"></ion-icon>
+                </div>
+                <span class="text-xs font-semibold uppercase tracking-widest text-zinc-300">Reels • Shorts •
+                  YouTube</span>
+              </div>
+              <div class="p-6 tilt-depth-1">
+                <h4 class="text-lg font-semibold text-white">High-Retention Reels & YouTube Cuts</h4>
+                <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+                  Hook engineering, kinetic captions, speed ramping, sound design, and color grading built for maximum
+                  watch-time.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 flex items-center justify-between">
+              <span class="text-xs text-zinc-500">Premiere Pro • After Effects</span>
+              <a href="https://wa.me/916394395060?text=Hi%20Ansh%2C%20I%20want%20to%20book%20a%20High-Retention%20Reel%20/%20YouTube%20Video%20Edit."
+                target="_blank" rel="noopener noreferrer"
+                class="px-4 py-2 rounded-full bg-white hover:bg-zinc-200 text-black text-xs font-semibold transition">Book
+                Edit ↗</a>
+            </div>
+          </article>
+
+          <article class="tilt-card rounded-2xl overflow-hidden flex flex-col justify-between" data-tilt>
+            <div>
+              <div class="relative h-44 overflow-hidden">
+                <img src="./images/design.png" alt="RBC Coin Video Editing & Design"
+                  class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+                <span
+                  class="absolute top-3 left-3 glass-pill px-3 py-1 rounded-full text-[10px] font-semibold text-white uppercase">Video
+                  & Design</span>
+              </div>
+              <div class="p-6 tilt-depth-1">
+                <h4 class="text-lg font-semibold text-white">RBC (Ruby) Coin — Promo Videos</h4>
+                <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+                  Edited promotional videos, animated brand templates, and high-CTR thumbnails with crisp visual
+                  storytelling.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 flex items-center justify-between">
+              <span class="text-xs text-zinc-500">Editing • Thumbnails</span>
+              <a href="https://www.linkedin.com/in/ansh-saxena387/" target="_blank" rel="noopener noreferrer"
+                class="px-4 py-2 rounded-full bg-white/10 hover:bg-white hover:text-black text-white text-xs font-semibold transition">Profile
+                ↗</a>
+            </div>
+          </article>
+
+          <article class="tilt-card rounded-2xl overflow-hidden flex flex-col justify-between" data-tilt>
+            <div>
+              <div
+                class="relative h-44 bg-gradient-to-br from-zinc-900 to-[#141418] flex flex-col items-center justify-center p-6">
+                <div
+                  class="w-12 h-12 rounded-full bg-white text-black flex items-center justify-center shadow-lg mb-2 tilt-depth-2">
+                  <ion-icon name="film" class="text-xl"></ion-icon>
+                </div>
+                <span class="text-xs font-semibold uppercase tracking-widest text-zinc-300">3D UI • Beat-Synced
+                  Cuts</span>
+              </div>
+              <div class="p-6 tilt-depth-1">
+                <h4 class="text-lg font-semibold text-white">Product & App Launch Promo Edits</h4>
+                <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+                  Dynamic UI screen animations, 3D device mockups, and beat-synced transitions crafted for product
+                  launches.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 flex items-center justify-between">
+              <span class="text-xs text-zinc-500">After Effects • Sound Sync</span>
+              <a href="https://wa.me/916394395060?text=Hi%20Ansh%2C%20I%20want%20to%20hire%20you%20for%20a%20Product%20/%20App%20Launch%20Promo%20Video%20Edit."
+                target="_blank" rel="noopener noreferrer"
+                class="px-4 py-2 rounded-full bg-white/10 hover:bg-white hover:text-black text-white text-xs font-semibold transition">Hire
+                for Edit ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: CODING & WEB DEVELOPMENT PROJECTS (SEPARATE SECTION BELOW) -->
+  <section id="coding-projects" class="section-wipe py-24 px-4 sm:px-6 reveal-blur">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.25em] text-zinc-500">02 / Coding & Web
+            Development</span>
+          <h2 class="text-4xl sm:text-5xl font-bold tracking-tight mt-2 text-white">
+            Web & Software <span class="text-sky-400">Projects</span>.
+          </h2>
+        </div>
+        <p class="text-zinc-400 max-w-md text-sm sm:text-base">
+          Full-stack and frontend applications built with React, Tailwind CSS, JavaScript, and Python/Django.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 tilt-scene">
+        <!-- Coding 1: Discord Clone -->
+        <article class="tilt-card rounded-2xl overflow-hidden flex flex-col justify-between" data-tilt>
+          <div>
+            <div class="relative h-48 overflow-hidden">
+              <img src="./images/discord.png" alt="Discord Clone"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span
+                class="absolute top-3 left-3 glass-pill px-3 py-1 rounded-full text-[10px] font-semibold text-white uppercase">Frontend</span>
+            </div>
+            <div class="p-6 tilt-depth-1">
+              <h3 class="text-xl font-semibold text-white">Discord Clone</h3>
+              <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+                Responsive clone website of Discord crafted with Tailwind CSS, sharpening layout precision and modern
+                frontend architecture.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 flex items-center justify-between gap-3">
+            <span class="text-xs text-zinc-500 font-medium">HTML • Tailwind CSS</span>
+            <a href="https://github.com/Anshhere07/Discord_clone" target="_blank" rel="noopener noreferrer"
+              class="px-4 py-2 rounded-full bg-white/10 hover:bg-white hover:text-black text-white text-xs font-semibold transition">Source
+              Code ↗</a>
+          </div>
+        </article>
+
+        <!-- Coding 2: Plan_With_Me -->
+        <article class="tilt-card rounded-2xl overflow-hidden flex flex-col justify-between" data-tilt>
+          <div>
+            <div class="relative h-48 overflow-hidden">
+              <img src="./images/plan.png" alt="Plan With Me"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span
+                class="absolute top-3 left-3 glass-pill px-3 py-1 rounded-full text-[10px] font-semibold text-white uppercase">React
+                App</span>
+            </div>
+            <div class="p-6 tilt-depth-1">
+              <h3 class="text-xl font-semibold text-white">Plan_With_Me</h3>
+              <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+                Interactive trip planning and booking web application built with React.js and Tailwind CSS.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 flex items-center justify-between gap-3">
+            <span class="text-xs text-zinc-500 font-medium">React • Tailwind CSS</span>
+            <a href="https://github.com/Anshhere07/Plan_With_Me" target="_blank" rel="noopener noreferrer"
+              class="px-4 py-2 rounded-full bg-white/10 hover:bg-white hover:text-black text-white text-xs font-semibold transition">Source
+              Code ↗</a>
+          </div>
+        </article>
+
+        <!-- Coding 3: E-Village Portal -->
+        <article class="tilt-card rounded-2xl overflow-hidden flex flex-col justify-between" data-tilt>
+          <div>
+            <div class="relative h-48 overflow-hidden">
+              <img src="./images/village.png" alt="E-Village Portal"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span
+                class="absolute top-3 left-3 glass-pill px-3 py-1 rounded-full text-[10px] font-semibold text-white uppercase">Full
+                Stack</span>
+            </div>
+            <div class="p-6 tilt-depth-1">
+              <h3 class="text-xl font-semibold text-white">E-Village Portal</h3>
+              <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+                Public welfare & schemes web portal engineered with Python and the Django Framework.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 flex items-center justify-between gap-3">
+            <span class="text-xs text-zinc-500 font-medium">Python • Django</span>
+            <a href="https://github.com/Anshhere07" target="_blank" rel="noopener noreferrer"
+              class="px-4 py-2 rounded-full bg-white/10 hover:bg-white hover:text-black text-white text-xs font-semibold transition">GitHub
+              ↗</a>
+          </div>
+        </article>
+
+        <!-- Coding 4: Weather Application -->
+        <article class="tilt-card rounded-2xl overflow-hidden flex flex-col justify-between" data-tilt>
+          <div>
+            <div class="relative h-48 overflow-hidden">
+              <img src="./images/weather.png" alt="Weather Application"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span
+                class="absolute top-3 left-3 glass-pill px-3 py-1 rounded-full text-[10px] font-semibold text-white uppercase">JavaScript</span>
+            </div>
+            <div class="p-6 tilt-depth-1">
+              <h3 class="text-xl font-semibold text-white">Weather Application</h3>
+              <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+                Dynamic, mobile-responsive real-time weather app built using HTML, CSS, and JavaScript.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 flex items-center justify-between gap-3">
+            <span class="text-xs text-zinc-500 font-medium">JavaScript • REST API</span>
+            <a href="https://github.com/Anshhere07/Weather_App" target="_blank" rel="noopener noreferrer"
+              class="px-4 py-2 rounded-full bg-white/10 hover:bg-white hover:text-black text-white text-xs font-semibold transition">Source
+              Code ↗</a>
+          </div>
+        </article>
+
+        <!-- Coding 5: Password Generator -->
+        <article class="tilt-card rounded-2xl overflow-hidden flex flex-col justify-between" data-tilt>
+          <div>
+            <div class="relative h-48 overflow-hidden">
+              <img src="./images/password.png" alt="Password Generator"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              <span
+                class="absolute top-3 left-3 glass-pill px-3 py-1 rounded-full text-[10px] font-semibold text-white uppercase">Utility</span>
+            </div>
+            <div class="p-6 tilt-depth-1">
+              <h3 class="text-xl font-semibold text-white">Password Generator</h3>
+              <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+                Responsive password generator with strength indicators and custom character rules.
+              </p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 flex items-center justify-between gap-3">
+            <span class="text-xs text-zinc-500 font-medium">JavaScript • UI</span>
+            <a href="https://github.com/Anshhere07/Password_Generator" target="_blank" rel="noopener noreferrer"
+              class="px-4 py-2 rounded-full bg-white/10 hover:bg-white hover:text-black text-white text-xs font-semibold transition">Source
+              Code ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- KINETIC CONNECT & CONTACT SECTION -->
+  <section id="contact" class="py-24 px-4 sm:px-6 reveal-blur">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12 select-none">
+        <div class="text-5xl sm:text-7xl md:text-8xl font-bold tracking-[0.2em] text-white">
+          <span class="connect-letter">C</span>
+          <span class="connect-letter">O</span>
+          <span class="connect-letter">N</span>
+          <span class="connect-letter">N</span>
+          <span class="connect-letter">E</span>
+          <span class="connect-letter">C</span>
+          <span class="connect-letter">T</span>
+        </div>
+        <p class="text-zinc-400 font-medium text-base sm:text-lg mt-2 tracking-wide">Let's work together on your next
+          video, social handle, or website</p>
+      </div>
+
+      <div class="corner-glow-box rounded-3xl p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Info -->
+        <div class="lg:col-span-5 flex flex-col justify-between space-y-8 relative z-10">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-widest text-sky-400">Let's Talk</span>
+            <h3 class="text-3xl sm:text-4xl font-bold text-white mt-2">Ansh Saxena</h3>
+            <p class="text-zinc-400 mt-3 text-sm sm:text-base leading-relaxed">
+              Available for freelance video editing, monthly social media handling, and web development projects. Reach
+              out directly below.
+            </p>
+          </div>
+
+          <div class="space-y-4 text-sm">
+            <a href="https://wa.me/916394395060" target="_blank" rel="noopener noreferrer"
+              class="flex items-center gap-3 text-zinc-300 hover:text-white transition">
+              <span
+                class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white">
+                <ion-icon name="logo-whatsapp" class="text-lg"></ion-icon>
+              </span>
+              <span class="font-medium">+91 639-4395-060</span>
+            </a>
+
+            <a href="mailto:saxenaansh387@gmail.com"
+              class="flex items-center gap-3 text-zinc-300 hover:text-white transition">
+              <span
+                class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white">
+                <ion-icon name="mail" class="text-lg"></ion-icon>
+              </span>
+              <span class="font-medium">saxenaansh387@gmail.com</span>
+            </a>
+          </div>
+
+          <div class="flex items-center gap-3 pt-2">
+            <a href="https://github.com/Anshhere07" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
+              class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-zinc-300 hover:border-white hover:text-white transition">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+            <a href="https://www.linkedin.com/in/ansh-saxena387/" target="_blank" rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-zinc-300 hover:border-white hover:text-white transition">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+            <a href="https://x.com/AnshSaxena98830" target="_blank" rel="noopener noreferrer" aria-label="Twitter"
+              class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-zinc-300 hover:border-white hover:text-white transition">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+            <a href="https://www.instagram.com/itz.me_ansh/" target="_blank" rel="noopener noreferrer"
+              aria-label="Instagram"
+              class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-zinc-300 hover:border-white hover:text-white transition">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right White-Pill Form -->
+        <div class="lg:col-span-7 relative z-10">
+          <form id="contact-form" name="contact-form" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="name" class="block text-xs font-medium uppercase tracking-wider text-zinc-400 mb-1.5">Your
+                  Name</label>
+                <input required type="text" id="name" name="name" placeholder="Ansh Saxena"
+                  class="w-full rounded-full bg-white text-zinc-900 px-5 py-3 text-sm font-medium outline-none focus:ring-2 focus:ring-sky-400" />
+              </div>
+              <div>
+                <label for="phone" class="block text-xs font-medium uppercase tracking-wider text-zinc-400 mb-1.5">Phone
+                  No</label>
+                <input required type="text" id="phone" name="phone" placeholder="+91 8128-8128-02"
+                  class="w-full rounded-full bg-white text-zinc-900 px-5 py-3 text-sm font-medium outline-none focus:ring-2 focus:ring-sky-400" />
+              </div>
+            </div>
+
+            <div>
+              <label for="email"
+                class="block text-xs font-medium uppercase tracking-wider text-zinc-400 mb-1.5">Email</label>
+              <input required type="email" id="email" name="email" placeholder="your@gmail.com"
+                class="w-full rounded-full bg-white text-zinc-900 px-5 py-3 text-sm font-medium outline-none focus:ring-2 focus:ring-sky-400" />
+            </div>
+
+            <div>
+              <label for="message"
+                class="block text-xs font-medium uppercase tracking-wider text-zinc-400 mb-1.5">Message</label>
+              <textarea required id="message" name="message" rows="4"
+                placeholder="Tell me about your video editing, social media handling, or web project..."
+                class="w-full rounded-2xl bg-white text-zinc-900 px-5 py-3 text-sm font-medium outline-none focus:ring-2 focus:ring-sky-400"></textarea>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+              <p id="form-status" class="text-xs font-semibold text-sky-400 min-h-[1rem]"></p>
+              <button type="submit" id="submit"
+                class="bg-white hover:bg-zinc-200 text-black font-bold px-8 py-3.5 rounded-full uppercase text-xs tracking-wider transition hover:scale-[1.02]">
+                Let's Talk →
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 bg-[#0A0A0D] py-12 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+      <div class="flex items-center gap-4">
+        <img src="./images/footimg.jpg" alt="Ansh Saxena"
+          class="w-12 h-12 rounded-full object-cover border border-white/25" />
+        <div>
+          <div class="text-base font-bold tracking-tight text-white">Ansh <span
+              class="text-zinc-400 font-medium">Saxena</span></div>
+          <p class="text-xs text-zinc-500">Video Editor • Social Media Strategist • Developer</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-6 text-sm font-medium text-zinc-400">
+        <a href="#home" class="hover:text-white transition">Home</a>
+        <a href="#skills" class="hover:text-white transition">Services</a>
+        <a href="#video-projects" class="hover:text-white transition">Video & Social</a>
+        <a href="#coding-projects" class="hover:text-white transition">Coding</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </div>
+
+      <p class="text-xs text-zinc-500">© 2026 <span class="text-zinc-300 font-medium">Ansh Saxena</span>. All Rights
+        Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom-Right WhatsApp Button -->
+  <a href="https://wa.me/916394395060?text=Hi%20Ansh%2C%20I%20visited%20your%20portfolio%20and%20want%20to%20discuss%20a%20project."
+    target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+    class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-black shadow-[0_12px_35px_rgba(37,211,102,0.45)] flex items-center justify-center transition transform hover:scale-110">
+    <ion-icon name="logo-whatsapp" class="text-3xl"></ion-icon>
+  </a>
+
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script type="module" src="/script.js"></script>
+</body>
+
+</html>
